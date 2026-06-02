@@ -1,0 +1,59 @@
+{
+  "siteId": "cantonese-dim-sum-culture",
+  "generatedAt": "2026-06-02T15:38:14.675937",
+  "categories": [
+    "beginner-cantonese-dim-sum-culture",
+    "advanced-cantonese-dim-sum-culture",
+    "tips-cantonese-dim-sum-culture",
+    "history-cantonese-dim-sum-culture",
+    "trending-cantonese-dim-sum-culture",
+    "tutorials-cantonese-dim-sum-culture"
+  ],
+  "categoryData": [
+    {
+      "category_slug": "beginner-cantonese-dim-sum-culture",
+      "category_name": "Beginner Cantonese Dim Sum Culture"
+    },
+    {
+      "category_slug": "advanced-cantonese-dim-sum-culture",
+      "category_name": "Advanced Cantonese Dim Sum Culture"
+    },
+    {
+      "category_slug": "tips-cantonese-dim-sum-culture",
+      "category_name": "Cantonese Dim Sum Culture Tips"
+    },
+    {
+      "category_slug": "history-cantonese-dim-sum-culture",
+      "category_name": "Cantonese Dim Sum Culture History"
+    },
+    {
+      "category_slug": "trending-cantonese-dim-sum-culture",
+      "category_name": "Trending Cantonese Dim Sum Culture"
+    },
+    {
+      "category_slug": "tutorials-cantonese-dim-sum-culture",
+      "category_name": "Cantonese Dim Sum Culture Tutorials"
+    }
+  ],
+  "articleCount": 60,
+  "design": {
+    "site_id": "cantonese-dim-sum-culture",
+    "color_scheme": {
+      "name": "Warm Orange",
+      "primary": "#c2410c",
+      "secondary": "#f97316",
+      "accent": "#fdba74",
+      "background": "#fff7ed",
+      "text": "#7c2d12",
+      "light": "#ffedd5"
+    },
+    "font": {
+      "family": "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif",
+      "heading": "'Segoe UI'",
+      "body": "Roboto"
+    },
+    "layout": "topbar",
+    "site_title": "Cantonese Dim Sum Culture Central",
+    "articles_per_row": 2
+  }
+}

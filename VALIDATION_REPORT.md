@@ -1,0 +1,88 @@
+# Validation Report - cantonese-dim-sum-culture
+
+Generated: 2026-06-02T15:38:14.675666
+
+## Passed
+
+- ✓ Required file exists: privacy.html
+- ✓ Required file exists: cookie-policy.html
+- ✓ Required file exists: terms.html
+- ✓ Required file exists: ad-policy.html
+- ✓ Required file exists: contact.html
+- ✓ Required file exists: about.html
+- ✓ Required file exists: dmca.html
+- ✓ Required file exists: accessibility.html
+- ✓ Suggested file exists: data-request.html
+- ✓ Suggested file exists: do-not-sell.html
+- ✓ Suggested file exists: third-party-disclosure.html
+- ✓ Suggested file exists: disclaimer.html
+- ✓ Suggested file exists: external-link-policy.html
+- ✓ Suggested file exists: content-policy.html
+- ✓ Suggested file exists: security-policy.html
+- ✓ Suggested file exists: children-privacy.html
+- ✓ Suggested file exists: refund-policy.html
+- ✓ Suggested file exists: faq.html
+- ✓ Suggested file exists: press-kit.html
+- ✓ Suggested file exists: feedback.html
+- ✓ Suggested file exists: code-of-conduct.html
+- ✓ Article word count OK: The Ultimate Guide to Beginner Cantonese Dim Sum Culture
+- ✓ Article word count OK: Beginner Cantonese Dim Sum Culture: Everything You Need to Know
+- ✓ Article word count OK: Understanding Beginner Cantonese Dim Sum Culture
+- ✓ Article word count OK: Beginner Cantonese Dim Sum Culture Tips and Best Practices
+- ✓ Article word count OK: The History of Beginner Cantonese Dim Sum Culture
+- ✓ Article word count OK: Beginner Cantonese Dim Sum Culture in 2026: Current Trends
+- ✓ Article word count OK: Future of Beginner Cantonese Dim Sum Culture
+- ✓ Article word count OK: Common Mistakes in Beginner Cantonese Dim Sum Culture
+- ✓ Article word count OK: Beginner Cantonese Dim Sum Culture for Beginners
+- ✓ Article word count OK: Advanced Beginner Cantonese Dim Sum Culture Techniques
+- ✓ Article word count OK: The Ultimate Guide to Advanced Cantonese Dim Sum Culture
+- ✓ Article word count OK: Advanced Cantonese Dim Sum Culture: Everything You Need to Know
+- ✓ Article word count OK: Understanding Advanced Cantonese Dim Sum Culture
+- ✓ Article word count OK: Advanced Cantonese Dim Sum Culture Tips and Best Practices
+- ✓ Article word count OK: The History of Advanced Cantonese Dim Sum Culture
+- ✓ Article word count OK: Advanced Cantonese Dim Sum Culture in 2026: Current Trends
+- ✓ Article word count OK: Future of Advanced Cantonese Dim Sum Culture
+- ✓ Article word count OK: Common Mistakes in Advanced Cantonese Dim Sum Culture
+- ✓ Article word count OK: Advanced Cantonese Dim Sum Culture for Beginners
+- ✓ Article word count OK: Advanced Advanced Cantonese Dim Sum Culture Techniques
+- ✓ Article word count OK: The Ultimate Guide to Cantonese Dim Sum Culture Tips
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tips: Everything You Need to Know
+- ✓ Article word count OK: Understanding Cantonese Dim Sum Culture Tips
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tips Tips and Best Practices
+- ✓ Article word count OK: The History of Cantonese Dim Sum Culture Tips
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tips in 2026: Current Trends
+- ✓ Article word count OK: Future of Cantonese Dim Sum Culture Tips
+- ✓ Article word count OK: Common Mistakes in Cantonese Dim Sum Culture Tips
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tips for Beginners
+- ✓ Article word count OK: Advanced Cantonese Dim Sum Culture Tips Techniques
+- ✓ Article word count OK: The Ultimate Guide to Cantonese Dim Sum Culture History
+- ✓ Article word count OK: Cantonese Dim Sum Culture History: Everything You Need to Know
+- ✓ Article word count OK: Understanding Cantonese Dim Sum Culture History
+- ✓ Article word count OK: Cantonese Dim Sum Culture History Tips and Best Practices
+- ✓ Article word count OK: The History of Cantonese Dim Sum Culture History
+- ✓ Article word count OK: Cantonese Dim Sum Culture History in 2026: Current Trends
+- ✓ Article word count OK: Future of Cantonese Dim Sum Culture History
+- ✓ Article word count OK: Common Mistakes in Cantonese Dim Sum Culture History
+- ✓ Article word count OK: Cantonese Dim Sum Culture History for Beginners
+- ✓ Article word count OK: Advanced Cantonese Dim Sum Culture History Techniques
+- ✓ Article word count OK: The Ultimate Guide to Trending Cantonese Dim Sum Culture
+- ✓ Article word count OK: Trending Cantonese Dim Sum Culture: Everything You Need to Know
+- ✓ Article word count OK: Understanding Trending Cantonese Dim Sum Culture
+- ✓ Article word count OK: Trending Cantonese Dim Sum Culture Tips and Best Practices
+- ✓ Article word count OK: The History of Trending Cantonese Dim Sum Culture
+- ✓ Article word count OK: Trending Cantonese Dim Sum Culture in 2026: Current Trends
+- ✓ Article word count OK: Future of Trending Cantonese Dim Sum Culture
+- ✓ Article word count OK: Common Mistakes in Trending Cantonese Dim Sum Culture
+- ✓ Article word count OK: Trending Cantonese Dim Sum Culture for Beginners
+- ✓ Article word count OK: Advanced Trending Cantonese Dim Sum Culture Techniques
+- ✓ Article word count OK: The Ultimate Guide to Cantonese Dim Sum Culture Tutorials
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tutorials: Everything You Need to Know
+- ✓ Article word count OK: Understanding Cantonese Dim Sum Culture Tutorials
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tutorials Tips and Best Practices
+- ✓ Article word count OK: The History of Cantonese Dim Sum Culture Tutorials
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tutorials in 2026: Current Trends
+- ✓ Article word count OK: Future of Cantonese Dim Sum Culture Tutorials
+- ✓ Article word count OK: Common Mistakes in Cantonese Dim Sum Culture Tutorials
+- ✓ Article word count OK: Cantonese Dim Sum Culture Tutorials for Beginners
+- ✓ Article word count OK: Advanced Cantonese Dim Sum Culture Tutorials Techniques
+- ✓ Ad configuration validated
